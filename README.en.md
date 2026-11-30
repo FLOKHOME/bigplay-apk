@@ -4,6 +4,11 @@
 
 **BigPlay IPTV 3.0.2 (versionCode 21)** – merged from the APKPure XAPK (`com.bigplay.tv`, versionCode 21) into a **single installable APK** (base + armeabi-v7a + all language configs + xhdpi) so it can be installed directly on a Fire TV using the Downloader app.
 
+## BIGPLAY by CPapps – free alternative (recommended)
+**BIGPLAY 4.2** (`com.bribouser.bigplay`, versionCode 42) – completely free IPTV app with **Xtream login + M3U**, runs on Fire OS 6 **without any patches** (minSdk 21, arm64-v8a, no PairIP/license check in the dex).
+- Download code (Downloader app): `https://tinyurl.com/bigplay-alt`
+- Xtream setup: open app → **ADD PLAYLIST / login** → enter the provider's server URL, username and password (or paste an M3U URL).
+
 ## Installation (Fire TV Stick)
 1. Install the **"Downloader" app (AFTVnews)** on the Fire TV.
 2. Settings → My Fire TV → Developer options → **Install unknown apps: Downloader → ON**.
