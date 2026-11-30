@@ -4,10 +4,13 @@
 
 **BigPlay IPTV 3.0.2 (versionCode 21)** – aus dem APKPure-XAPK (`com.bigplay.tv`, versionCode 21) zu einer **einzigen installierbaren APK** gemerged (Base + armeabi-v7a + alle Sprach-Configs + xhdpi), damit sie sich per Downloader-App direkt auf dem Fire TV installieren lässt.
 
-## BIGPLAY von CPapps – kostenlose Alternative (empfohlen)
-**BIGPLAY 4.2** (`com.bribouser.bigplay`, versionCode 42) – komplett kostenlose IPTV-App mit **Xtream-Login + M3U**, läuft **ohne Patches** auf Fire OS 6 (minSdk 21, arm64-v8a, kein PairIP/Lizenzcheck im Dex).
-- Download-Code (Downloader-App): `https://tinyurl.com/bigplay-alt`
-- Xtream einrichten: App starten → **ADD PLAYLIST / Login** → Server-URL, Benutzername und Passwort des Anbieters eingeben (oder M3U-URL einfügen).
+## TiviMate – beste Fire-TV-Lösung (32-Bit-kompatibel)
+**TiviMate 5.3.3** (`ar.tvplayer.tv`, versionCode 1000005332) – der Standard-IPTV-Player für Fire TV. **Universal-APK inkl. armeabi-v7a** → läuft auch auf Fire-OS-6-Sticks (32-Bit-Userland), minSdk 23, Original-Play-Signatur unverändert, SHA-256 `beaebb25…e909ee6c` (VirusTotal 0/74, Quelle APKBA).
+- Download-Code (Downloader-App): `https://tinyurl.com/tivimate-fos6`
+- Xtream einrichten: Playlist hinzufügen → **Xtream-Login** (Server-URL, Benutzer, Passwort).
+- Kosten: Basis-Wiedergabe kostenlos; Premium (Mehrfach-Playlists, Aufnahme, Catch-up, Weiterlesen-Positionen) ca. 10 USD/Jahr als In-App-Abo.
+
+**Hinweis zu BIGPLAY-Alt:** BIGPLAY 4.2 (CPapps) ist arm64-only → auf Fire-OS-6-Sticks (32-Bit-Userland trotz 64-Bit-SoC) meldet der Stick „nicht kompatibel". TiviMate umgeht das als Universal-Build.
 
 ## Installation (Fire TV Stick)
 1. Auf dem Fire TV die App **„Downloader" (AFTVnews)** installieren.
